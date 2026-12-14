@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "pedidos": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "python", "${CLAUDE_PROJECT_DIR}/exercicios/md03_simulador_claude_code/mcp_server.py"],
+      "env": { "LOJA_API_TOKEN": "${LOJA_API_TOKEN}" }
+    },
+    "data-warehouse": {
+      "type": "http",
+      "url": "https://warehouse.internal/mcp",
+      "headers": { "Authorization": "Bearer ${WAREHOUSE_MCP_TOKEN}" }
+    }
+  }
+}
