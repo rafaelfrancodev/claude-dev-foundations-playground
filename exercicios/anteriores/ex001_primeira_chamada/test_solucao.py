@@ -11,7 +11,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from exercicios.ex001_primeira_chamada.solucao import (
+from exercicios.anteriores.ex001_primeira_chamada.solucao import (
     contar_tokens,
     perguntar,
     perguntar_em_streaming,

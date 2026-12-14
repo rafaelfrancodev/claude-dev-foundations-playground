@@ -1,7 +1,7 @@
 """Exercício 001: primeira chamada ao Claude, streaming e contagem de tokens.
 
 Rode de verdade (gasta poucos tokens):
-    uv run python -m exercicios.ex001_primeira_chamada.solucao
+    uv run python -m exercicios.anteriores.ex001_primeira_chamada.solucao
 """
 
 from __future__ import annotations

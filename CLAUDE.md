@@ -24,7 +24,7 @@ exercicios/exNNN_*/  README.md (explicação) + solucao.py + test_solucao.py
 uv sync                                   # instala dependências
 uv run pytest                             # testes offline (sem gastar tokens)
 uv run pytest -m live                     # testes que chamam a API real
-uv run python -m exercicios.ex001_primeira_chamada.solucao
+uv run python -m exercicios.anteriores.ex001_primeira_chamada.solucao
 ```
 
 ## Convenções

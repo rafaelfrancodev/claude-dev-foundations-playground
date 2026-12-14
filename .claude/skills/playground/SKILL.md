@@ -33,7 +33,7 @@ Próximo número: o maior `exercicios/exNNN_*` + 1. Pasta `exercicios/exNNN_<slu
 | `solucao.py` | a implementação |
 | `test_solucao.py` | os testes |
 
-Use `exercicios/ex001_primeira_chamada/` como referência de estilo.
+Use `exercicios/anteriores/ex001_primeira_chamada/` como referência de estilo.
 
 ### `solucao.py`
 - Python 3.11, type hints, docstrings e comentários **em PT-BR**, só onde explicam o *porquê*.

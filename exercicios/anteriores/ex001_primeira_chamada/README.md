@@ -1,6 +1,6 @@
 # 001 · Primeira chamada, streaming e contagem de tokens
 
-**Módulo da prova:** 1 · Foundations ([doc](../../.claude/docs/modulo-1-foundations.md))
+**Módulo da prova:** 1 · Foundations ([doc](../../../.claude/docs/modulo-1-foundations.md))
 
 ## A tarefa
 
@@ -45,9 +45,9 @@ a chamada usa `client.beta.messages` em vez de `client.messages`.
 - `test_live_chamada_real` chama a API de verdade e só roda com `-m live`.
 
 ```bash
-uv run pytest exercicios/ex001_primeira_chamada          # offline
-uv run pytest -m live exercicios/ex001_primeira_chamada  # API real
-uv run python -m exercicios.ex001_primeira_chamada.solucao
+uv run pytest exercicios/anteriores/ex001_primeira_chamada          # offline
+uv run pytest -m live exercicios/anteriores/ex001_primeira_chamada  # API real
+uv run python -m exercicios.anteriores.ex001_primeira_chamada.solucao
 ```
 
 ## Pegadinhas de prova
