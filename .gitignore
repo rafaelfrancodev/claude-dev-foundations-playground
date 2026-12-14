@@ -11,3 +11,6 @@ __pycache__/
 
 # Claude Code (arquivos locais)
 .claude/settings.local.json
+
+# IDE
+.idea/
